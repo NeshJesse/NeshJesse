@@ -34,11 +34,12 @@ When im not working on code,I draw portraits,work on CAD and 3D models of hardwa
 ---
 
 ## 📌 Featured Projects
-* 🧰 **Dev Brief (Flutter Desktop App)** – daily snapshot of your projects & productivity, POTUS-style brief for devs
-* 📊 **Sports Betting Planner** – JSON-driven prediction simulator for managing slips, tracking best performing leagues & bets
+* **GanjiBoard** is a web-based infinite canvas application for visual financial planning and collaborative budgeting(Plan,create and share financial budgets)[🔗 deployed](https://ganjiboard.vercel.app/).
+* 🧰 **Dev Brief (Flutter Desktop App)** – daily snapshot of your projects & productivity, POTUS-style brief for devs[🔗 deployed](https://briefbird.vercel.app/)
+* 📊 **Sports Betting Planner** – JSON-driven prediction simulator for managing slips, tracking best performing leagues & bets.[🔗 deployed](https://slipkitchen.vercel.app/)
 * 🎙️ **Voices on Photos** – store voice notes inside photos via QR codes
-* 🛒 **Quick Cart (Shopify Widget)** – floating storefront widget for faster checkout [🔗 deployed](https://rapido-cart.vercel.app/widget.js)
-* **Pomodoro Timer** → lightweight, single-file HTML app with audio + visual feedback.
+* 🛒 **Quick Cart (Shopify Widget)** – floating storefront widget for faster checkout [🔗 deployed](https://rapido-cart.vercel.app/)
+* **InjectBuddy** →  The Peaceful Protest Organizer App.[🔗 deployed](https://injectbuddy.vercel.app/)
 
 ---
 

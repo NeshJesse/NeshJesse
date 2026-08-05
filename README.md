@@ -1,9 +1,7 @@
 
 # Hi there 👋 I'm Nehemiah Onyango
-
-🚀 A full stack developer and software engineer ,Passionate about building tools, apps, and experiments that make life and work more efficient.
-I enjoy exploring new technologies, tinkering with side projects, and automating workflow.
-Obsesed with building statups that solve niche problems with the potential for profitability
+I am Many things but for now,Im A full stack developer and software engineer ,Passionate about building tools, apps, and experiments that make life and work more efficient.
+I enjoy tinkering with side projects, and im obsesed with building statups that solve niche problems with the potential for profitability
 
 When im not working on code,I draw portraits,work on CAD and 3D models of hardware that can solve niche problems
 
@@ -19,10 +17,11 @@ When im not working on code,I draw portraits,work on CAD and 3D models of hardwa
 ---
 
 ## 📌 Featured Projects
+ 🧰 **Dossier** –an app that helps you manage your contacts and remember who you saved and why  [🔗 deployed](https://dossier-three-iota.vercel.app/).
+ **NudgeMate** -an app that helps you remeber to work on your goals everyday at specific times using quotes that are provoking and pushy [🔗 deployed](https://nudgemate.vercel.app/).
 * **GanjiBoard** is a web-based infinite canvas application for visual financial planning and collaborative budgeting(Plan,create and share financial budgets)[🔗 deployed](https://ganjiboard.vercel.app/).
 * 🧰 **Dev Brief (Flutter Desktop App)** – daily snapshot of your projects & productivity, POTUS-style brief for devs[🔗 deployed](https://briefbird.vercel.app/)
 * 📊 **Sports Betting Planner** – JSON-driven prediction simulator for managing slips, tracking best performing leagues & bets.[🔗 deployed](https://slipkitchen.vercel.app/)
-* 🎙️ **Voices on Photos** – store voice notes inside photos via QR codes
 * 🛒 **Quick Cart (Shopify Widget)** – floating storefront widget for faster checkout [🔗 deployed](https://rapido-cart.vercel.app/)
 * **InjectBuddy** →  The Peaceful Protest Organizer App.[🔗 deployed](https://injectbuddy.vercel.app/)
 
@@ -42,13 +41,10 @@ When im not working on code,I draw portraits,work on CAD and 3D models of hardwa
 
 * Making cross-platform Flutter desktop apps production-ready.
 * Smarter project automation (dependency analysis, tech stack detection).
-* AI-assisted summaries for projects + productivity workflows.
-* Building clean, minimal web apps with **dark mode** by default.
 * SaaS development-Solving niche problems with promise for profitability
-* ⚡ AI Transparency & Bias Detection (MindSpore explainability tools)
 * 📦 Developer Productivity: lightweight project managers & daily briefs
 * 📈 Low-barrier B2B opportunities in African tech ecosystems
-* 3D modelling anD CAD
+* Blender and CAD
 
 ---
 

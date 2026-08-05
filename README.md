@@ -17,8 +17,8 @@ When im not working on code,I draw portraits,work on CAD and 3D models of hardwa
 ---
 
 ## 📌 Featured Projects
- 🧰 **Dossier** –an app that helps you manage your contacts and remember who you saved and why  [🔗 deployed](https://dossier-three-iota.vercel.app/).
- **NudgeMate** -an app that helps you remeber to work on your goals everyday at specific times using quotes that are provoking and pushy [🔗 deployed](https://nudgemate.vercel.app/).
+* 🧰 **Dossier** –an app that helps you manage your contacts and remember who you saved and why  [🔗 deployed](https://dossier-three-iota.vercel.app/)
+* **NudgeMate** -an app that helps you remember to work on your goals everyday at specific times using quotes that are provoking and pushy [🔗 deployed](https://nudgemate.vercel.app/).
 * **GanjiBoard** is a web-based infinite canvas application for visual financial planning and collaborative budgeting(Plan,create and share financial budgets)[🔗 deployed](https://ganjiboard.vercel.app/).
 * 🧰 **Dev Brief (Flutter Desktop App)** – daily snapshot of your projects & productivity, POTUS-style brief for devs[🔗 deployed](https://briefbird.vercel.app/)
 * 📊 **Sports Betting Planner** – JSON-driven prediction simulator for managing slips, tracking best performing leagues & bets.[🔗 deployed](https://slipkitchen.vercel.app/)
